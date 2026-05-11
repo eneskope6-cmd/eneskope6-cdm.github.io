@@ -1,0 +1,486 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Lezzet House — Fine Dining · İstanbul</title>
+  <meta name="description" content="Lezzet House — Boğaz manzaralı fine dining restoran. Şef özel tadım menüleri, özel etkinlikler ve seçkin şarap koleksiyonu." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,500;0,700;0,900;1,500&family=Manrope:wght@300;400;500;600;700&family=Cormorant+Garamond:ital,wght@0,400;0,600;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span><i class="fa-solid fa-phone"></i> +90 212 555 34 21</span>
+      <span class="topbar__mid"><i class="fa-solid fa-star"></i> Michelin Guide · Tavsiye Edilen 2024</span>
+      <span><i class="fa-solid fa-clock"></i> Bugün açık · 12:00 — 00:00</span>
+    </div>
+  </div>
+
+  <header class="nav" id="nav">
+    <div class="nav__inner container">
+      <a href="#home" class="brand">
+        <span class="brand__mark">L</span>
+        <span class="brand__text">Lezzet <em>House</em></span>
+      </a>
+
+      <nav class="menu" id="menu">
+        <a href="#home">Anasayfa</a>
+        <a href="#about">Hakkımızda</a>
+        <a href="#menu-section">Menü</a>
+        <a href="#tasting">Tadım Menüsü</a>
+        <a href="#gallery">Galeri</a>
+        <a href="#private">Özel Etkinlik</a>
+        <a href="#reserve">Rezervasyon</a>
+      </nav>
+
+      <div class="nav__right">
+        <button class="cart-btn" id="cartBtn" aria-label="Sepet">
+          <i class="fa-solid fa-bag-shopping"></i>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+        <a href="#reserve" class="btn btn--gold nav__cta">Masa Ayırt</a>
+      </div>
+
+      <button class="burger" id="burger" aria-label="Menü">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </header>
+
+  <section class="hero" id="home">
+    <div class="hero__bg"></div>
+    <div class="hero__overlay"></div>
+    <div class="hero__grain"></div>
+
+    <div class="container hero__content">
+      <p class="eyebrow eyebrow--light">Est. 2012 · Bebek, İstanbul</p>
+      <h1 class="hero__title">
+        <span class="word">Damakta</span>
+        <span class="word"><em>iz bırakan</em></span>
+        <span class="word">bir lezzet</span>
+        <span class="word">yolculuğu.</span>
+      </h1>
+      <p class="hero__sub">
+        Boğaz manzaralı salonumuzda Türk mutfağının köklü mirası, dünya mutfaklarının zarafetiyle buluşuyor.
+        Şef özel tabaklar, özenle seçilmiş şaraplar, unutulmaz bir akşam.
+      </p>
+      <div class="hero__actions">
+        <a href="#tasting" class="btn btn--gold">Tadım Menüsünü Gör</a>
+        <a href="#reserve" class="btn btn--ghost"><i class="fa-regular fa-calendar"></i> Rezervasyon Yap</a>
+      </div>
+
+      <div class="hero__stats">
+        <div><strong>12+</strong><span>Yıllık Miras</span></div>
+        <div><strong>60+</strong><span>İmza Tabak</span></div>
+        <div><strong>120+</strong><span>Şarap Seçkisi</span></div>
+        <div><strong>4.9★</strong><span>2.400+ Konuk</span></div>
+      </div>
+    </div>
+
+    <div class="scroll-cue"><span></span>aşağı kaydır</div>
+  </section>
+
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>★ Michelin Guide Tavsiyesi</span><span>·</span>
+      <span>TripAdvisor Travelers' Choice 2024</span><span>·</span>
+      <span>Gault & Millau 3 Toque</span><span>·</span>
+      <span>Time Out Best Dining 2023</span><span>·</span>
+      <span>World Luxury Restaurant Awards</span><span>·</span>
+      <span>★ Michelin Guide Tavsiyesi</span><span>·</span>
+      <span>TripAdvisor Travelers' Choice 2024</span><span>·</span>
+      <span>Gault & Millau 3 Toque</span><span>·</span>
+      <span>Time Out Best Dining 2023</span><span>·</span>
+      <span>World Luxury Restaurant Awards</span><span>·</span>
+    </div>
+  </div>
+
+  <section class="about section" id="about">
+    <div class="container about__grid">
+      <div class="about__images">
+        <img src="Havalı restoran atmosferi, şık modern iç mekan, yumuşak aydınlatma, zarif masa düzeni, sıcak ambiyans, lüks dekorasyon.jpg" alt="Restoran atmosferi" class="about__img about__img--1" />
+        <img src="https://images.unsplash.com/photo-1577219491135-ce391730fb2c?auto=format&fit=crop&w=700&q=80" alt="Şef çalışırken" class="about__img about__img--2" />
+        <div class="about__badge">
+          <i class="fa-solid fa-award"></i>
+          <div>
+            <strong>Michelin Guide</strong>
+            <span>Tavsiye Edilen · 2023 / 2024</span>
+          </div>
+        </div>
+        <div class="about__quote">
+          <i class="fa-solid fa-quote-left"></i>
+          <p>"Her tabak; bir anı, bir toprak, bir mevsim."</p>
+          <footer>— Şef Emre Yılmaz</footer>
+        </div>
+      </div>
+
+      <div class="about__text">
+        <p class="eyebrow">Hakkımızda</p>
+        <h2>Her tabak, anlatacak bir <span class="accent">hikâye</span> taşır.</h2>
+        <p class="lead">
+          2012'den bu yana Bebek'in kalbinde, Boğaz'ın en zarif köşelerinden birinde konuklarımızı ağırlıyoruz.
+          Anadolu'nun köklü mirasını çağdaş tekniklerle yeniden yorumluyor, dünyanın dört bir yanından gelen
+          ilhamla masalarınıza eşsiz bir deneyim sunuyoruz.
+        </p>
+        <ul class="feature-list">
+          <li><i class="fa-solid fa-seedling"></i> <div><strong>Çiftlikten masaya</strong><span>Yerel üreticilerle günlük taze malzeme</span></div></li>
+          <li><i class="fa-solid fa-fire"></i> <div><strong>Odun ateşinde pişirme</strong><span>Geleneksel teknikle modern sunum</span></div></li>
+          <li><i class="fa-solid fa-wine-glass"></i> <div><strong>Sommelier eşliğinde</strong><span>120+ uluslararası şarap, 40+ imza kokteyl</span></div></li>
+          <li><i class="fa-solid fa-violin"></i> <div><strong>Canlı müzik akşamları</strong><span>Perşembe, Cuma, Cumartesi 20:00'dan itibaren</span></div></li>
+        </ul>
+        <a href="#reserve" class="btn btn--gold">Akşamınızı Bize Emanet Edin <i class="fa-solid fa-arrow-right"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section class="tasting section" id="tasting">
+    <div class="tasting__bg"></div>
+    <div class="container">
+      <div class="section-head section-head--light">
+        <p class="eyebrow">Şef'in Seçkisi</p>
+        <h2>Tadım <span class="accent">Menüleri</span></h2>
+        <p class="section-sub">Yedi veya on bir kurstan oluşan, şef Emre Yılmaz'ın özenle hazırladığı imza deneyimler. Her tabak, yanında önerilen şarap eşleşmesiyle sunulur.</p>
+      </div>
+
+      <div class="tasting__grid">
+
+        <article class="plan">
+          <header class="plan__head">
+            <span class="plan__pill">Klasik</span>
+            <h3>Anadolu Yolculuğu</h3>
+            <p>5 kurs · 90 dakika</p>
+          </header>
+          <div class="plan__price">
+            <span class="sm">Kişi başı</span>
+            <strong>₺1.450</strong>
+            <span class="sm">+ Şarap eşlemesi ₺650</span>
+          </div>
+          <ul class="plan__list">
+            <li>Amuse-bouche · kavrulmuş fındık & nar ekşisi</li>
+            <li>Başlangıç · karides güveç, köz biber emülsiyonu</li>
+            <li>Ara · truffle mantı, mahlepli yoğurt</li>
+            <li>Ana · kuzu tandır, patlıcan pürülü</li>
+            <li>Tatlı · fındıklı baklava, kahve dondurması</li>
+          </ul>
+          <a href="#reserve" class="btn btn--ghost btn--full">Bu Menüyü Rezerve Et</a>
+        </article>
+
+        <article class="plan plan--featured">
+          <header class="plan__head">
+            <span class="plan__pill plan__pill--gold">En Çok Tercih Edilen</span>
+            <h3>Şef'in İmzası</h3>
+            <p>7 kurs · 2 saat</p>
+          </header>
+          <div class="plan__price">
+            <span class="sm">Kişi başı</span>
+            <strong>₺2.250</strong>
+            <span class="sm">+ Premium şarap eşlemesi ₺1.100</span>
+          </div>
+          <ul class="plan__list">
+            <li>Kanepeler · kaviar, füme levrek tartar</li>
+            <li>Başlangıç · karides güveç + içli köfte duo</li>
+            <li>Çorba · kestaneli yaban mantarı</li>
+            <li>Ara · ekşi mayalı ekmek, zeytinyağı seçkisi</li>
+            <li>Balık · taze Akdeniz levreği, sumak kabuğu</li>
+            <li>Et · wagyu bonfile, antep fıstığı püre</li>
+            <li>Final · sufle, dondurulmuş baklava, fıstıklı künefe</li>
+          </ul>
+          <a href="#reserve" class="btn btn--gold btn--full">Bu Menüyü Rezerve Et</a>
+        </article>
+
+        <article class="plan">
+          <header class="plan__head">
+            <span class="plan__pill">Chef's Table</span>
+            <h3>Private Omakase</h3>
+            <p>11 kurs · Mutfakta · 3 saat</p>
+          </header>
+          <div class="plan__price">
+            <span class="sm">Kişi başı · min 2, max 6</span>
+            <strong>₺4.750</strong>
+            <span class="sm">Şampanya & premium şarap dahil</span>
+          </div>
+          <ul class="plan__list">
+            <li>Mutfakta şefle birebir deneyim</li>
+            <li>11 kurstan oluşan özel seçki</li>
+            <li>Haftalık değişen imza tabaklar</li>
+            <li>Özel imzalı menü hatırası</li>
+            <li>Sommelier eşliğinde şarap seansı</li>
+          </ul>
+          <a href="#reserve" class="btn btn--ghost btn--full">Yerleri Rezerve Et</a>
+        </article>
+
+      </div>
+
+      <p class="tasting__note"><i class="fa-solid fa-circle-info"></i> Tadım menüleri masadaki tüm konuklar için geçerlidir. Diyet ve alerji tercihlerinizi rezervasyon sırasında iletebilirsiniz.</p>
+    </div>
+  </section>
+
+  <section class="menu-sec section" id="menu-section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">À La Carte</p>
+        <h2>Şefin <span class="accent">Seçkileri</span></h2>
+        <p class="section-sub">Sepete ekle, rezervasyonla birlikte not olarak ilet ya da WhatsApp'tan özel sipariş ver.</p>
+      </div>
+
+      <div class="tabs" id="tabs">
+        <button class="tab is-active" data-tab="all">Tümü</button>
+        <button class="tab" data-tab="starters">Başlangıçlar</button>
+        <button class="tab" data-tab="mains">Ana Yemekler</button>
+        <button class="tab" data-tab="fusion">Füzyon</button>
+        <button class="tab" data-tab="desserts">Tatlılar</button>
+        <button class="tab" data-tab="wine">Şarap</button>
+      </div>
+
+      <div class="menu-grid" id="menuGrid"></div>
+    </div>
+  </section>
+
+  <section class="gallery section" id="gallery">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Galeri</p>
+        <h2>Gözlerle <span class="accent">tadılan</span> anlar</h2>
+      </div>
+
+      <div class="gallery__grid" id="galleryGrid"></div>
+    </div>
+  </section>
+
+  <section class="private section" id="private">
+    <div class="container private__wrap">
+      <div class="private__content">
+        <p class="eyebrow">Özel Etkinlikler</p>
+        <h2>Düğün, doğum günü, kurumsal akşam <span class="accent">yemekleri</span></h2>
+        <p>Lezzet House'un özel salonları 12 ile 80 kişi arasında etkinliklere ev sahipliği yapar.
+          Özel menü tasarımı, ışıklandırma, canlı müzik ve profesyonel servis ekibimizle unutulmaz bir gece düzenliyoruz.</p>
+
+        <div class="private__cards">
+          <div class="pcard">
+            <i class="fa-solid fa-heart"></i>
+            <h4>Nişan & Düğün</h4>
+            <p>80 kişiye kadar özel salon, paket menü, dekorasyon</p>
+            <span>₺1.850 / kişi başı'ndan itibaren</span>
+          </div>
+          <div class="pcard">
+            <i class="fa-solid fa-briefcase"></i>
+            <h4>Kurumsal</h4>
+            <p>Gala yemekleri, ödül törenleri, toplantı sonrası akşam</p>
+            <span>Teklif için iletişime geçin</span>
+          </div>
+          <div class="pcard">
+            <i class="fa-solid fa-cake-candles"></i>
+            <h4>Kutlamalar</h4>
+            <p>Doğum günü, yıldönümü, mezuniyet özel menüleri</p>
+            <span>₺950 / kişi başı'ndan itibaren</span>
+          </div>
+        </div>
+
+        <div class="private__cta">
+          <a href="#contact" class="btn btn--gold">Teklif Al</a>
+          <a href="https://wa.me/902125553421" class="btn btn--ghost"><i class="fa-brands fa-whatsapp"></i> WhatsApp ile Görüş</a>
+        </div>
+      </div>
+
+      <div class="private__img">
+        <img src="https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=900&q=80" alt="Özel etkinlik atmosferi" />
+        <div class="private__stat">
+          <strong>500+</strong>
+          <span>Başarılı etkinlik</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="reserve section" id="reserve">
+    <div class="reserve__bg"></div>
+    <div class="container reserve__wrap">
+      <div class="reserve__info">
+        <p class="eyebrow">Rezervasyon</p>
+        <h2>Masanızı <span class="accent">ayırt</span> edelim</h2>
+        <p>Akşam yemeği için bir köşe, özel bir akşam için tüm salon.
+          Rezervasyon talebiniz için lütfen formu doldurun; sommelier ekibimiz 1 saat içinde size dönüş yapar.</p>
+        <ul class="info-list">
+          <li><i class="fa-solid fa-clock"></i> Pzt — Paz · 12:00 — 00:00</li>
+          <li><i class="fa-solid fa-phone"></i> +90 212 555 34 21</li>
+          <li><i class="fa-solid fa-location-dot"></i> Bebek Mah. Boğaz Cad. No:12, İstanbul</li>
+          <li><i class="fa-solid fa-car"></i> Vale park ücretsiz</li>
+          <li><i class="fa-solid fa-shirt"></i> Smart casual giyim kuralları</li>
+        </ul>
+      </div>
+
+      <form class="reserve__form" id="reserveForm" novalidate>
+        <div class="field">
+          <label>Ad Soyad</label>
+          <input type="text" name="name" required placeholder="Adınız" />
+        </div>
+        <div class="field field--row2">
+          <div>
+            <label>Telefon</label>
+            <input type="tel" name="phone" required placeholder="05xx xxx xx xx" />
+          </div>
+          <div>
+            <label>E-posta</label>
+            <input type="email" name="email" required placeholder="ornek@mail.com" />
+          </div>
+        </div>
+        <div class="field field--row">
+          <div>
+            <label>Tarih</label>
+            <input type="date" name="date" required />
+          </div>
+          <div>
+            <label>Saat</label>
+            <input type="time" name="time" required />
+          </div>
+          <div>
+            <label>Kişi</label>
+            <select name="guests" required>
+              <option value="">Seçin</option>
+              <option value="1">1 Kişi</option>
+              <option value="2">2 Kişi</option>
+              <option value="3">3 Kişi</option>
+              <option value="4">4 Kişi</option>
+              <option value="5">5 Kişi</option>
+              <option value="6+">6+ Kişi</option>
+            </select>
+          </div>
+        </div>
+        <div class="field">
+          <label>Menü Tercihi (opsiyonel)</label>
+          <select name="tasting">
+            <option value="alacarte">À la carte</option>
+            <option value="anadolu">Anadolu Yolculuğu — ₺1.450</option>
+            <option value="imza">Şef'in İmzası — ₺2.250</option>
+            <option value="omakase">Private Omakase — ₺4.750</option>
+          </select>
+        </div>
+        <div class="field">
+          <label>Özel Notlar</label>
+          <textarea name="note" rows="3" placeholder="Alerji, diyet tercihi, özel gün..."></textarea>
+        </div>
+        <button type="submit" class="btn btn--gold btn--full">
+          <i class="fa-regular fa-calendar-check"></i> Rezervasyon Talebi Gönder
+        </button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <section class="tmn section">
+    <div class="container">
+      <div class="section-head">
+        <p class="eyebrow">Konuklarımız</p>
+        <h2>Onların <span class="accent">sözleriyle</span></h2>
+      </div>
+      <div class="tmn__grid">
+        <article class="tmn__card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"İstanbul'un en zarif mekanlarından. Kuzu tandır adeta bir sanat eseriydi. Sommelier'in önerdiği şarap eşleşmesi muhteşemdi."</p>
+          <footer>
+            <div class="avatar">AK</div>
+            <div><strong>Ayşe Kılıç</strong><span>Food Blogger · Gurme Günlük</span></div>
+          </footer>
+        </article>
+        <article class="tmn__card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Hem boğaz manzarası hem de füzyon tabaklar. 10. yıldönümümüz için mükemmel bir seçimdi. Gece özel bir sürpriz hazırladılar, unutulmaz oldu."</p>
+          <footer>
+            <div class="avatar">ME</div>
+            <div><strong>Mehmet & Elif</strong><span>Sadık Konuk · 3 yıl</span></div>
+          </footer>
+        </article>
+        <article class="tmn__card">
+          <div class="stars"><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i><i class="fa-solid fa-star"></i></div>
+          <p>"Şef'in özel omakase menüsü beni çocukluğuma götürdü. 11 kurs boyunca tek bir tabak bile sıradan değildi. Servis kusursuz, atmosfer büyüleyici."</p>
+          <footer>
+            <div class="avatar">CA</div>
+            <div><strong>Can Aydın</strong><span>Gurme · Time Out İstanbul</span></div>
+          </footer>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer" id="contact">
+    <div class="container footer__grid">
+      <div>
+        <a href="#home" class="brand brand--lg">
+          <span class="brand__mark">L</span>
+          <span class="brand__text">Lezzet <em>House</em></span>
+        </a>
+        <p class="footer__about">Türk ve dünya mutfağının en seçkin tatlarını boğaz manzaralı atmosferimizde sunuyoruz. Her ziyaret, yeni bir hikâye.</p>
+        <div class="socials">
+          <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+          <a href="#" aria-label="TripAdvisor"><i class="fa-solid fa-star"></i></a>
+          <a href="https://wa.me/902125553421" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div>
+        <h4>İletişim</h4>
+        <p><i class="fa-solid fa-location-dot"></i> Bebek Mah. Boğaz Cad. No:12, İstanbul</p>
+        <p><i class="fa-solid fa-phone"></i> +90 212 555 34 21</p>
+        <p><i class="fa-solid fa-envelope"></i> merhaba@lezzethouse.com</p>
+        <p><i class="fa-brands fa-whatsapp"></i> +90 532 111 22 33</p>
+      </div>
+
+      <div>
+        <h4>Çalışma Saatleri</h4>
+        <p>Pazartesi — Cuma <span>12:00 — 00:00</span></p>
+        <p>Cumartesi — Pazar <span>11:00 — 01:00</span></p>
+        <p class="muted">Brunch: Hafta sonu 10:00 — 14:00</p>
+        <p class="muted">Canlı müzik: Per/Cu/Cmt 20:00</p>
+      </div>
+
+      <div>
+        <h4>VIP Bülten</h4>
+        <p class="muted">Şef'in özel menülerinden, yeni sezon kartlarından ve özel etkinliklerden <strong>ilk siz</strong> haberdar olun. Kayıtlılara hoşgeldin kokteyli ikram edilir.</p>
+        <form class="news" id="newsForm">
+          <input type="email" placeholder="E-posta adresiniz" required />
+          <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+        </form>
+      </div>
+    </div>
+
+    <div class="footer__bottom container">
+      <p>© <span id="year"></span> Lezzet House. Tüm hakları saklıdır.</p>
+      <p>Sevgiyle pişirilir · İstanbul'da hazırlanır</p>
+    </div>
+  </footer>
+
+  <aside class="drawer" id="cartDrawer" aria-hidden="true">
+    <div class="drawer__panel">
+      <header class="drawer__head">
+        <h3>Sepetiniz</h3>
+        <button class="drawer__close" id="cartClose" aria-label="Kapat"><i class="fa-solid fa-xmark"></i></button>
+      </header>
+      <div class="drawer__body" id="cartBody">
+        <p class="drawer__empty">Henüz tabak eklemediniz.</p>
+      </div>
+      <footer class="drawer__foot">
+        <div class="drawer__total"><span>Toplam</span><strong id="cartTotal">₺0</strong></div>
+        <a href="#" class="btn btn--gold btn--full" id="cartWa">
+          <i class="fa-brands fa-whatsapp"></i> WhatsApp'tan Sipariş Ver
+        </a>
+        <button class="drawer__clear" id="cartClear">Sepeti Temizle</button>
+      </footer>
+    </div>
+    <div class="drawer__backdrop" id="cartBackdrop"></div>
+  </aside>
+
+  <a href="https://wa.me/902125553421?text=Merhaba%2C%20rezervasyon%20yapmak%20istiyorum." class="fab-wa" aria-label="WhatsApp'tan iletişim">
+    <i class="fa-brands fa-whatsapp"></i>
+  </a>
+
+  <div class="toast" id="toast"><i class="fa-solid fa-circle-check"></i><span id="toastMsg"></span></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
